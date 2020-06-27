@@ -7,3 +7,4 @@
   ./configure --with-pcre=/home/pengzhi/software/pcre-8.00 --with-openssl=/home/pengzhi/software/openssl-master
   make && make install
 
+https://github.com/openresty/lua-nginx-module
