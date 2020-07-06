@@ -11,3 +11,4 @@ nginx-lua 学习官网
 https://github.com/openresty/lua-nginx-module
 
 https://moonbingbing.gitbooks.io/openresty-best-practices/content/openresty/response.html
+https://moonbingbing.gitbooks.io/openresty-best-practices/content/lua/editor.html
